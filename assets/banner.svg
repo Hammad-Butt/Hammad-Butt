@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Hammad Butt: Turning Ideas Into Digital Products</title>
+  <desc id="desc">Associate Software Engineer and Web / IT Support Specialist in Lahore, Pakistan. 20 plus websites, 95 plus PageSpeed, SecureGuard creator.</desc>
+  <rect width="1200" height="320" fill="#0C0D09"/>
+  <g fill="none" stroke="#C8F24E" stroke-opacity="0.13" stroke-width="1">
+    <path d="M0 48H1200M0 96H1200M0 144H1200M0 192H1200M0 240H1200M0 288H1200"/>
+    <path d="M48 0V320M96 0V320M144 0V320M1056 0V320M1104 0V320M1152 0V320"/>
+    <path d="M900 0V40H940V80H1000M1200 120H1140V168H1100V220H1060"/>
+    <path d="M0 270H35V230H80V190H120"/>
+  </g>
+  <g fill="#FF6B35" opacity="0.85">
+    <circle cx="940" cy="40" r="4"/><circle cx="1000" cy="80" r="4"/><circle cx="1140" cy="120" r="4"/><circle cx="80" cy="230" r="4"/>
+  </g>
+  <rect x="72" y="48" width="8" height="188" rx="4" fill="#C8F24E"/>
+  <text x="108" y="108" fill="#F3F0E3" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="1">Hammad Butt</text>
+  <text x="110" y="153" fill="#C8F24E" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600">Associate Software Engineer &amp; Web / IT Support Specialist</text>
+  <text x="110" y="190" fill="#F3F0E3" font-family="Arial, Helvetica, sans-serif" font-size="23">Turning Ideas Into Digital Products.</text>
+  <text x="110" y="220" fill="#F3F0E3" font-family="Arial, Helvetica, sans-serif" font-size="16" opacity="0.78">Lahore, Pakistan</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <rect x="108" y="254" width="178" height="40" rx="20" fill="#C8F24E"/><text x="197" y="280" fill="#0C0D09">20+ Websites</text>
+    <rect x="300" y="254" width="190" height="40" rx="20" fill="#FF6B35"/><text x="395" y="280" fill="#0C0D09">95+ PageSpeed</text>
+    <rect x="504" y="254" width="220" height="40" rx="20" fill="#C8F24E"/><text x="614" y="280" fill="#0C0D09">SecureGuard Creator</text>
+  </g>
+  <path d="M880 256H1128" stroke="#FF6B35" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1128" cy="256" r="7" fill="#C8F24E"/>
+</svg>
